@@ -286,8 +286,8 @@ The 640 model was chosen as `best.pt`: it has a slightly higher mAP50-95 and is 
 At confidence threshold **0.4** (IoU ≥ 0.5): 40 actual objects, 38 correct, 1 missed, 0 false detections and 1 misclassification (a glass bottle detected as PET).
 
 <p align="center">
-  <img src="docs/confusion_matrix_test.png" width="420" alt="Confusion matrix on the test split">
-  <img src="docs/training_curves_640.png" width="420" alt="Training curves">
+  <img src="docs/docs/confusion_matrix_test.png" width="420" alt="Confusion matrix on the test split">
+  <img src="docs/docs/" width="420" alt="Training curves">
 </p>
 
 > ⚠️ **About these numbers:** the test scores are very high (mAP50 = 1.0) because the test images come from the same Roboflow project as the training images and look similar. Real-world performance in new locations is lower, which is why the real-world tests below matter more.
@@ -304,7 +304,7 @@ At confidence threshold **0.4** (IoU ≥ 0.5): 40 actual objects, 38 correct, 1 
 <!-- Add webcam screenshots from the indoor/outdoor tests to docs/ and show them here -->
 | Detections on validation images | Error on a test image |
 |:--:|:--:|
-| <img src="docs/example_detections.jpg" width="400"> | <img src="docs/failure_example_1.jpg" width="400"> |
+| <img src="docs/docs/example_detections.jpg" width="400"> | <img src="docs/docs/failure_example_1.jpg" width="400"> |
 
 In the error images, 🟩 = correct, 🟥 = wrong class or false detection, 🟦 = missed object.
 
