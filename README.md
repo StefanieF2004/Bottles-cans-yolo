@@ -1,7 +1,5 @@
 <div align="center">
 
-🇲🇰 [Македонска верзија](README_MK.md)
-
 # ♻️ Real-Time Detection and Counting of Discarded Bottles and Cans
 
 **A YOLO-based computer vision system that detects, classifies and counts discarded PET bottles, aluminium cans and glass bottles from a standard laptop webcam in real time.**
@@ -15,9 +13,9 @@
 
 [Overview](#-overview) •
 [Features](#-features) •
-[Installation](#-installation) •
+[Installation](#️-installation) •
 [Usage](#-usage) •
-[Training](#-training-on-google-colab) •
+[Training](#️-training-on-google-colab) •
 [Evaluation](#-evaluation) •
 [Results](#-results) •
 [Team](#-team)
@@ -73,10 +71,11 @@ bottles-cans-yolo/
 ├── download_dataset.py   # Downloads the dataset from Roboflow (API or ZIP) and fixes data.yaml
 ├── check_dataset.py      # Dataset statistics: images per split, objects per class, background images
 ├── extract_frames.py     # Extracts ~1 frame/s from videos, drops blurry, dark and duplicate frames
-├── requirements.txt
+├── requirements.txt      # Python dependencies
+├── REPORT_TEMPLATE.md    # Template for the project report
 ├── .env.example          # Template for the Roboflow API key (copy it to .env, never commit .env)
+├── .gitignore
 ├── models/               # Trained weights: best.pt (= 640 model), yolo26n_640_best.pt, yolo26n_832_best.pt
-├── runs/                 # Training curves and configs for each run
 ├── reports/              # Dataset statistics, training comparison and test-set evaluation
 └── docs/                 # Images used in this README
 ```
@@ -110,6 +109,8 @@ pip install -r requirements.txt
 
 > 💡 If PowerShell blocks `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once and try again.
 
+> 💡 No Git? On the GitHub page click **Code → Download ZIP**, extract it, and open the folder in VS Code.
+
 ### 3. Roboflow API key (only needed to download the dataset)
 
 Copy `.env.example` to `.env` and paste your key (Roboflow → **Settings → API Keys**):
@@ -126,7 +127,7 @@ ROBOFLOW_API_KEY=your_private_key_here
 
 ### Run the real-time app
 
-Put the trained weights in `models/best.pt`, then:
+The trained model is already included in `models/best.pt`, so you can start right away:
 
 ```bash
 python detect_webcam.py                      # default webcam (0)
@@ -189,7 +190,7 @@ The dataset is managed in **Roboflow** and exported in YOLO format.
 
 ```bash
 # Download through the Roboflow API (key read from .env)
-python download_dataset.py --workspace bottles-and-cans --project <project-id> --version <n>
+python download_dataset.py --workspace bottles-and-cans --project bottles-and-cans-2 --version 1
 
 # ...or from a ZIP exported from Roboflow (format: YOLOv8 / YOLO11 / YOLO26)
 python download_dataset.py --zip path/to/export.zip
@@ -287,7 +288,7 @@ At confidence threshold **0.4** (IoU ≥ 0.5): 40 actual objects, 38 correct, 1 
 
 <p align="center">
   <img src="docs/docs/confusion_matrix_test.png" width="420" alt="Confusion matrix on the test split">
-  <img src="docs/docs/training_curves_6_40.png" width="420" alt="Training curves">
+  <img src="docs/docs/training_curves_640.png" width="420" alt="Training curves">
 </p>
 
 > ⚠️ **About these numbers:** the test scores are very high (mAP50 = 1.0) because the test images come from the same Roboflow project as the training images and look similar. Real-world performance in new locations is lower, which is why the real-world tests below matter more.
@@ -301,7 +302,6 @@ At confidence threshold **0.4** (IoU ≥ 0.5): 40 actual objects, 38 correct, 1 
 
 ### Example detections
 
-<!-- Add webcam screenshots from the indoor/outdoor tests to docs/ and show them here -->
 | Detections on validation images | Error on a test image |
 |:--:|:--:|
 | <img src="docs/docs/example_detections.jpg" width="400"> | <img src="docs/docs/failure_example_1.jpg" width="400"> |
@@ -327,10 +327,10 @@ The best ways to improve the model are more diverse images (locations, surfaces,
 
 | Name | Role |
 |---|---|
-| Sandra Karova | Data collection & annotation* |
-| Stefanija Fileva | Model training & evaluation* |
-| Krume Tasev | Real-time application* |
-| Mario Ivanov | Testing & documentation* |
+| Sandra Karova | Data collection & annotation |
+| Stefanija Fileva | Model training & evaluation |
+| Krume Tasev | Real-time application |
+| Mario Ivanov | Testing & documentation |
 
 ---
 
