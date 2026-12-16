@@ -77,6 +77,7 @@ bottles-cans-yolo/
 ├── .gitignore
 ├── models/               # Trained weights: best.pt (= 640 model), yolo26n_640_best.pt, yolo26n_832_best.pt
 ├── reports/              # Dataset statistics, training comparison and test-set evaluation
+├── videos/               # Real-world test recordings
 └── docs/                 # Images used in this README
 ```
 
@@ -297,8 +298,18 @@ At confidence threshold **0.4** (IoU ≥ 0.5): 40 actual objects, 38 correct, 1 
 
 | Test | Location | Actual | Detected | Missed | False | Misclassified | FPS |
 |---|---|:--:|:--:|:--:|:--:|:--:|:--:|
-| Indoor | – | – | – | – | – | – | – |
+| Indoor | University laboratory | – | – | – | – | – | – |
 | Outdoor | – | – | – | – | – | – | – |
+
+### Test videos
+
+Recordings of the app running in the university laboratory (indoor test). Click a link, then **View raw** (or the download button) to watch it:
+
+- 🎬 [Lab test 1](videos/snimka1.mp4)
+- 🎬 [Lab test 2](videos/snimka2.mp4)
+- 🎬 [Lab test 3](videos/snimka3.mp4)
+- 🎬 [Lab test 4](videos/snimka4.mp4)
+- 🎬 [Lab test 5](videos/snimka5.mp4)
 
 ### Example detections
 
