@@ -298,8 +298,9 @@ At confidence threshold **0.4** (IoU ≥ 0.5): 40 actual objects, 38 correct, 1 
 
 | Test | Location | Actual | Detected | Missed | False | Misclassified | FPS |
 |---|---|:--:|:--:|:--:|:--:|:--:|:--:|
-| Indoor | University laboratory | – | – | – | – | – | – |
-| Outdoor | – | – | – | – | – | – | – |
+| Indoor | University laboratory | 5 (1 can, 1 glass, 3 PET) | 5 | 0 | 0 | 0 | – |
+
+All five objects were new bottles and cans that were **not part of the dataset**, and the model detected and classified every one of them correctly, which shows that it generalises beyond the training images.
 
 ### Test videos
 
