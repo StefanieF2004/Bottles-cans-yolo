@@ -327,10 +327,10 @@ The best ways to improve the model are more diverse images (locations, surfaces,
 
 | Name | Role |
 |---|---|
-| *Member 1* | *e.g. data collection & annotation* |
-| *Member 2* | *e.g. model training & evaluation* |
-| *Member 3* | *e.g. real-time application* |
-| *Member 4* | *e.g. testing & documentation* |
+| Sandra Karova | *e.g. data collection & annotation* |
+| Stefanija Fileva | *e.g. model training & evaluation* |
+| Krume Tasev | *e.g. real-time application* |
+| Mario Ivanov | *e.g. testing & documentation* |
 
 ---
 
