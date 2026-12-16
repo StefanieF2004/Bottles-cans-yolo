@@ -287,7 +287,7 @@ At confidence threshold **0.4** (IoU ≥ 0.5): 40 actual objects, 38 correct, 1 
 
 <p align="center">
   <img src="docs/docs/confusion_matrix_test.png" width="420" alt="Confusion matrix on the test split">
-  <img src="docs/docs/" width="420" alt="Training curves">
+  <img src="docs/docs/training_curves_6_40.png" width="420" alt="Training curves">
 </p>
 
 > ⚠️ **About these numbers:** the test scores are very high (mAP50 = 1.0) because the test images come from the same Roboflow project as the training images and look similar. Real-world performance in new locations is lower, which is why the real-world tests below matter more.
