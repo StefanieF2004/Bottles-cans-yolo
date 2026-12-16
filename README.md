@@ -213,7 +213,7 @@ Roboflow project `bottles-and-cans-2`, version 1 (from [`reports/dataset_stats.m
 
 > The train split contains Roboflow augmented copies, which is why it is 87% of the images instead of 70%.
 
-🔗 Dataset link: *add your Roboflow Universe link here*
+🔗 Dataset: [Roboflow – bottles-and-cans-2 v1](https://app.roboflow.com/bottles-and-cans/bottles-and-cans-2/1)
 
 ---
 
@@ -327,10 +327,10 @@ The best ways to improve the model are more diverse images (locations, surfaces,
 
 | Name | Role |
 |---|---|
-| Sandra Karova | *e.g. data collection & annotation* |
-| Stefanija Fileva | *e.g. model training & evaluation* |
-| Krume Tasev | *e.g. real-time application* |
-| Mario Ivanov | *e.g. testing & documentation* |
+| Sandra Karova | Data collection & annotation* |
+| Stefanija Fileva | Model training & evaluation* |
+| Krume Tasev | Real-time application* |
+| Mario Ivanov | Testing & documentation* |
 
 ---
 
