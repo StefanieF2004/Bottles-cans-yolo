@@ -302,11 +302,9 @@ At confidence threshold **0.4** (IoU ≥ 0.5): 40 actual objects, 38 correct, 1 
 
 ### Example detections
 
-| Detections on validation images | Error on a test image |
-|:--:|:--:|
-| <img src="docs/docs/example_detections.jpg" width="400"> | <img src="docs/docs/failure_example_1.jpg" width="400"> |
-
-In the error images, 🟩 = correct, 🟥 = wrong class or false detection, 🟦 = missed object.
+| Detections on validation images |
+|:--:|
+| <img src="docs/docs/example_detections.jpg" width="600"> |
 
 ---
 
