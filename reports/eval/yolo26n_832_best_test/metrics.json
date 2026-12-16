@@ -1,0 +1,110 @@
+{
+  "weights": "models/yolo26n_832_best.pt",
+  "split": "test",
+  "imgsz": 832,
+  "conf_threshold": 0.4,
+  "iou_threshold": 0.5,
+  "num_images": 45,
+  "ultralytics_per_class": [
+    {
+      "class": "pet_bottle",
+      "precision": 0.9732,
+      "recall": 1.0,
+      "mAP50": 1.0,
+      "mAP50_95": 0.9858
+    },
+    {
+      "class": "aluminium_can",
+      "precision": 0.9769,
+      "recall": 1.0,
+      "mAP50": 1.0,
+      "mAP50_95": 0.9821
+    },
+    {
+      "class": "glass_bottle",
+      "precision": 1.0,
+      "recall": 0.9279,
+      "mAP50": 1.0,
+      "mAP50_95": 0.8628
+    }
+  ],
+  "ultralytics_overall": {
+    "class": "ВКУПНО (all)",
+    "precision": 0.9834,
+    "recall": 0.976,
+    "mAP50": 1.0,
+    "mAP50_95": 0.9436
+  },
+  "at_conf_per_class": [
+    {
+      "class": "pet_bottle",
+      "TP": 18,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.9474,
+      "recall": 1.0
+    },
+    {
+      "class": "aluminium_can",
+      "TP": 9,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "class": "glass_bottle",
+      "TP": 12,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9231
+    }
+  ],
+  "counting_totals": {
+    "actual": 40,
+    "detected": 40,
+    "correct": 39,
+    "missed": 0,
+    "false": 0,
+    "misclassified": 1
+  },
+  "confusion_matrix": [
+    [
+      18,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      12,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "confusion_labels": [
+    "pet_bottle",
+    "aluminium_can",
+    "glass_bottle",
+    "background"
+  ],
+  "speed_ms_per_image": {
+    "preprocess": 6.4595274888738965,
+    "inference": 14.044649755548258,
+    "loss": 0.0007871333259067291,
+    "postprocess": 3.500389822228398
+  }
+}

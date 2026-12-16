@@ -1,0 +1,32 @@
+{
+  "train": {
+    "images": 750,
+    "background_images": 81,
+    "objects": {
+      "pet_bottle": 333,
+      "glass_bottle": 168,
+      "aluminium_can": 177
+    },
+    "tiny_boxes": 0
+  },
+  "val": {
+    "images": 70,
+    "background_images": 8,
+    "objects": {
+      "aluminium_can": 21,
+      "pet_bottle": 30,
+      "glass_bottle": 11
+    },
+    "tiny_boxes": 0
+  },
+  "test": {
+    "images": 45,
+    "background_images": 5,
+    "objects": {
+      "pet_bottle": 18,
+      "aluminium_can": 9,
+      "glass_bottle": 13
+    },
+    "tiny_boxes": 0
+  }
+}

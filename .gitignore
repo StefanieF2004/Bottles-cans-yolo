@@ -1,0 +1,11 @@
+.env
+.venv/
+datasets/
+runs/
+logs/
+screenshots/
+recordings/
+extracted_frames/
+__pycache__/
+*.pt
+!models/.gitkeep
